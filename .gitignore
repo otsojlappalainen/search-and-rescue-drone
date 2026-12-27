@@ -1,0 +1,21 @@
+# Publish only the source files explicitly listed here.
+*
+!*/
+!/.gitattributes
+!/.gitignore
+!/README.md
+!/firmware/drone/Bmp280.h
+!/firmware/drone/BoundedRadio.h
+!/firmware/drone/FlightSdLog.h
+!/firmware/drone/TxController.h
+!/firmware/drone/drone.ino
+!/firmware/drone/partitions.csv
+!/firmware/receiver/partitions.csv
+!/firmware/receiver/receiver.ino
+!/libraries/SarRadio/library.properties
+!/libraries/SarRadio/src/SarPacket.h
+!/libraries/SarRadio/src/SarProfile.h
+!/libraries/SarRadio/src/SarRadio.h
+!/libraries/SarRadio/src/UsbLine.h
+!/tools/flight_log.py
+!/tools/locate.py
